@@ -14,8 +14,9 @@ for Mr. Wan Muhammad Ikhwan Bin Wan Mohammad, our CSC 415 lecturer.
 # Contents available in the repository
 In this repository, visitors are expected to find these files:
 
-1. pseudocode.txt
-2. thermosim.cpp
+1. README.txt
+2. pseudocode.txt
+3. thermosim.cpp
 
 For the purpose of submission, addition of thermosim_report.docx, thermosim_flowchart.docx and a different README.txt were created and all are compiled together in a .zip file.
 
