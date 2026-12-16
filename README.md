@@ -31,6 +31,29 @@ Thermosim is a modular C++ console application that compares **Ideal Gas Law** p
 * **Mode 2 — Multi-Gas Non-Ideality Benchmark (Fixed Container):**
   * Evaluates $\text{N}_2$, $\text{CO}_2$, $\text{H}_2\text{O}$, and $\text{He}$ simultaneously under identical $(n, T, V_{\text{fixed}})$ vessel conditions against the Ideal Gas reference pressure.
  
+# Governing Mathematical Formulations
+
+Using $R = 8.31446\ \text{J}/(\text{mol}\cdot\text{K})$, $1\ \text{atm} = 101.325\ \text{kPa}$, and $V_{\text{m}^3} = 0.001\,V_{\text{L}}$:
+
+$$P_{\text{ideal}} = \frac{n R T}{1000\,V_{\text{m}^3}} \quad [\text{kPa}]$$
+
+$$P_{\text{vdW}} = \frac{1}{1000}\left(\frac{n R T}{V_{\text{m}^3} - n b} - \frac{a n^2}{V_{\text{m}^3}^2}\right) \quad [\text{kPa}] \qquad (V_{\text{m}^3} > n b)$$
+
+$$Z = \frac{1000\,P_{\text{vdW}}\,V_{\text{m}^3}}{n R T}, \qquad \text{Dev}(\%) = \frac{\vert{}P_{\text{ideal}} - P_{\text{vdW}}\vert{}}{P_{\text{ideal}}} \times 100\%$$
+
+$$T_c = \frac{8a}{27 R b}, \qquad P_c = \frac{a}{27000 b^2} \quad [\text{kPa}], \qquad T_b = \frac{a}{R b}$$
+
+$$W_{\text{ideal}} = n R T \ln\!\left(\frac{V_f}{V_i}\right), \qquad W_{\text{vdW}} = n R T \ln\!\left(\frac{V_{f,\text{m}^3} - n b}{V_{i,\text{m}^3} - n b}\right) + a n^2 \left(\frac{1}{V_{f,\text{m}^3}} - \frac{1}{V_{i,\text{m}^3}}\right)$$
+
+### Built-in Preset Gas Constants (NIST Reference Data)
+
+| Gas Species | $a$ ($\text{Pa}\cdot\text{m}^6/\text{mol}^2$) | $b$ ($\text{m}^3/\text{mol}$) | $T_c$ ($\text{K}$) | $P_c$ ($\text{kPa}$) | $T_b$ ($\text{K}$) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Nitrogen ($\text{N}_2$)** | `0.13700` | `0.0000387` | `126.15` | `3387.92` | `425.77` |
+| **Carbon Dioxide ($\text{CO}_2$)** | `0.36400` | `0.0000427` | `303.78` | `7394.04` | `1025.27` |
+| **Water Vapor ($\text{H}_2\text{O}$)** | `0.55360` | `0.0000305` | `647.14` | `22039.27` | `2183.05` |
+| **Helium ($\text{He}$)** | `0.00346` | `0.0000238` | `5.18` | `226.23` | `17.48` |
+ 
 # Build & Run
 
 `ThermoSim.cpp` uses only standard C++ headers (`<iostream>`, `<iomanip>`, `<cmath>`, `<string>`) with zero external library dependencies.
