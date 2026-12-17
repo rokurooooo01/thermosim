@@ -7,7 +7,7 @@ This is a repository containing all materials created for group project assessme
 1. Asfa Izzat (rokurooooo01) - Group Director
 2. Syahmi Azimat
 3. Tun Ahmad Syakirin Aimi
-4. f
+4. Syakir Iman
 
 for Mr. Wan Muhammad Ikhwan Bin Wan Mohammad, our CSC 415 lecturer.
 
@@ -106,3 +106,7 @@ Repository Structure
   * Renders proportional ASCII deviation bars (`0–50%` scale) and identifies the species exhibiting peak departure from ideality.
 * **Physical Boundary Enforcement:**
   * Validates positive thermodynamic inputs and enforces the molecular covolume limit ($V > n \cdot b$) to prevent unphysical negative free-volume states and division-by-zero singularities.
+ 
+# Remarks
+
+This group project was easier than my previous PTI assessment project, so I'm glad to curate this project in a proper manner.
