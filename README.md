@@ -110,3 +110,5 @@ Repository Structure
 # Remarks
 
 This group project was easier than my previous PTI assessment project, so I'm glad to curate this project in a proper manner.
+
+This project was also assisted using Google Gemini 4 Hydrogen (i know it's not the best model for coding), only for evaluating our report and adding some ideas.
